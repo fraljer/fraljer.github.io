@@ -28,13 +28,20 @@ body {
     position: relative;
 }
 .topbar::before {
-    content: "fråljer";
-    color: white;
-    font-family: "Bytesized", monospace;
-    font-size: 24px;
+    content: "";
+    background-image: url("../assets/fraljer.png");
+
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    width: 31px;
+    height: 31px;
+
     display: block;
     position: absolute;
-    white-space: nowrap;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
 }
 
 .topbar-button {
